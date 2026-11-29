@@ -103,6 +103,7 @@ Star the repo if you want a reminder when 2026 deals start landing.
 | [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser. | Black Friday 2026: 35% OFF Starter yearly, $149 a year instead of $228, no code needed, shown on the pricing page (Nov 24 - Dec 1, 2026; ends 11:59 PM PT) |
 | [VimNinja](https://www.vimninja.com/upgrade?utm_source=blackfridaydeals.dev&utm_medium=deal-list&utm_campaign=black-friday-2026) | Interactive Vim course where every lesson runs in a real Vim editor in the browser, from first motions to your own Neovim config. The first 13 chapters are free. | Black Friday 2026: 34% OFF Lifetime Pro ($29 to $19), one payment, no code needed (Nov 25 - Nov 30, 2026; ends 11:59 PM PT) |
 | [refer.is](https://refer.is/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bfcm-2026&utm_content=tushar) | Link shortener with QR codes and click analytics, API and MCP server for developers. | Black Friday 2026: 30% off all plans with code BF2026 (Nov 27 - Dec 1, 2026) |
+| [ProWebLook](https://proweblook.com/black-friday?utm_source=blackfridaydeals.dev&utm_medium=deal-list&utm_campaign=black-friday-2026) | Developer verification & data API suite (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server. | Black Friday 2026: 30% off credit packs and subscriptions (up to 44% off Annual) with code BFCM2026 (Nov 29 - Dec 16, 2026) |
 
 ## Submit a deal
 

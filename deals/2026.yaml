@@ -380,3 +380,8 @@ deals:
     category: developer-tools
     offer: "Black Friday 2026: 30% off all plans with code BF2026 (Nov 27 - Dec 1, 2026)"
     description: Link shortener with QR codes and click analytics, API and MCP server for developers.
+  - name: ProWebLook
+    url: https://proweblook.com/black-friday?utm_source=blackfridaydeals.dev&utm_medium=deal-list&utm_campaign=black-friday-2026
+    category: developer-tools
+    offer: "Black Friday 2026: 30% off credit packs and subscriptions (up to 44% off Annual) with code BFCM2026 (Nov 29 - Dec 16, 2026)"
+    description: "Developer verification & data API suite (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server."
