@@ -370,3 +370,8 @@ deals:
     category: design
     offer: "Black Friday 2026: 35% OFF Starter yearly, $149 a year instead of $228, no code needed, shown on the pricing page (Nov 24 - Dec 1, 2026; ends 11:59 PM PT)"
     description: AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser.
+  - name: VimNinja
+    url: https://www.vimninja.com/upgrade?utm_source=blackfridaydeals.dev&utm_medium=deal-list&utm_campaign=black-friday-2026
+    category: courses
+    offer: "Black Friday 2026: 61% OFF Lifetime Pro ($49 to $19), one payment, no code needed (Nov 25 - Nov 30, 2026; ends 11:59 PM PT)"
+    description: Interactive Vim course where every lesson runs in a real Vim editor in the browser, from first motions to your own Neovim config. The first 13 chapters are free.
