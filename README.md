@@ -100,6 +100,7 @@ Star the repo if you want a reminder when 2026 deals start landing.
 | [Beam](https://www.beam.cloud/pricing) | Serverless GPUs, sandboxes and VMs for running AI apps, inference and agents, deployed from Python or any container and billed by usage. | Black Friday 2026: 2x credits, every credit purchase matched 1:1 up to $100 in free credits (buy $20, get $20 free), no code needed, applied automatically, new and existing accounts (Nov 27 - Nov 30, 2026; ends 11:59 PM ET) |
 | [The Cyber Instructor](https://learn.thecyberinstructor.com/) | Cybersecurity training with a live AI for Cybersecurity bootcamp (AI red teaming, securing LLM apps, agents, governance) and a self-paced subscription. | Black Friday 2026: 30% OFF everything with code BF30, including the 6-week live AI for Cybersecurity bootcamp ($2,099 to $1,469) and TCI Pro (Nov 23 - Nov 30, 2026; bootcamp price until Dec 4, 2026) |
 | [AdverseMonitor](https://adversemonitor.com/black-friday) | Alerts security teams when ransomware leak sites or Telegram posts name a monitored domain. MSSP Pro and Scale include a read API. | 40–60% off the first year for new annual subscribers, applied automatically through January 1, 2027 UTC. |
+| [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser. | Black Friday 2026: 35% OFF Starter yearly, $149 a year instead of $228, no code needed, shown on the pricing page (Nov 24 - Dec 1, 2026; ends 11:59 PM PT) |
 
 ## Submit a deal
 

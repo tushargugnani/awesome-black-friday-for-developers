@@ -365,3 +365,8 @@ deals:
     category: developer-tools
     offer: "40–60% off the first year for new annual subscribers, applied automatically through January 1, 2027 UTC."
     description: "Alerts security teams when ransomware leak sites or Telegram posts name a monitored domain. MSSP Pro and Scale include a read API."
+  - name: AI Architectures
+    url: https://ai-architectures.com/pricing
+    category: design
+    offer: "Black Friday 2026: 35% OFF Starter yearly, $149 a year instead of $228, no code needed, shown on the pricing page (Nov 24 - Dec 1, 2026; ends 11:59 PM PT)"
+    description: AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser.
