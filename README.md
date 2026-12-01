@@ -105,6 +105,7 @@ Star the repo if you want a reminder when 2026 deals start landing.
 | [refer.is](https://refer.is/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bfcm-2026&utm_content=tushar) | Link shortener with QR codes and click analytics, API and MCP server for developers. | Black Friday 2026: 30% off all plans with code BF2026 (Nov 27 - Dec 1, 2026) |
 | [ProWebLook](https://proweblook.com/black-friday?utm_source=blackfridaydeals.dev&utm_medium=deal-list&utm_campaign=black-friday-2026) | Developer verification & data API suite (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server. | Black Friday 2026: 30% off credit packs and subscriptions (up to 44% off Annual) with code BFCM2026 (Nov 29 - Dec 16, 2026) |
 | [Modern Security AI Security Certification](https://www.modernsecurity.io/courses/ai-security-certification) | Hands-on AI security training from instructors who have presented at NorthSec, DEF CON, and Black Hat. | 20% OFF with code msec-bf20 at checkout (ends Jan 4, 2027) |
+| [Molyin](https://molyin.com/black-friday?utm_source=github_bfcm) | AI studio for video (Seedance 2.5, Kling 4.0, Veo 3.1), images (GPT Image 2.6, Seedream 5.5), and music (Suno 6) under one credit pool. | Black Friday 2026: extra 20% OFF annual plans (up to 60% OFF monthly, from $7.99/mo) & 20% OFF never-expire credit packs, auto-applied at checkout (Dec 1 - Dec 8, 2026) |
 
 ## Submit a deal
 
