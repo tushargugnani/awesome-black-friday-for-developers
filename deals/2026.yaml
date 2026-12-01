@@ -385,3 +385,8 @@ deals:
     category: developer-tools
     offer: "Black Friday 2026: 30% off credit packs and subscriptions (up to 44% off Annual) with code BFCM2026 (Nov 29 - Dec 16, 2026)"
     description: "Developer verification & data API suite (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server."
+  - name: Modern Security AI Security Certification
+    url: https://www.modernsecurity.io/courses/ai-security-certification
+    category: courses
+    offer: "20% OFF with code msec-bf20 at checkout (ends Jan 4, 2027)"
+    description: Hands-on AI security training from instructors who have presented at NorthSec, DEF CON, and Black Hat.
