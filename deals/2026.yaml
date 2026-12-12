@@ -390,3 +390,8 @@ deals:
     category: courses
     offer: "20% OFF with code msec-bf20 at checkout (ends Jan 4, 2027)"
     description: Hands-on AI security training from instructors who have presented at NorthSec, DEF CON, and Black Hat.
+  - name: Taskade
+    url: https://www.taskade.com/pricing
+    category: developer-tools
+    offer: "Black Friday 2026: 30% OFF the first year of a yearly plan with code CYBER for new subscribers on the payment page (Pro $84 first year then $120/yr; Pro is $10/mo billed yearly before the code). Yearly plans qualify (until Dec 31, 2026, 11:59 PM Pacific)"
+    description: Taskade Genesis turns one prompt into a working app for CRMs, client portals, invoice trackers, and booking pages, with agents, tasks, notes, and automations in one workspace.
