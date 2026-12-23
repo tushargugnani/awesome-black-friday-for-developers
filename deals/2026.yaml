@@ -390,3 +390,8 @@ deals:
     category: courses
     offer: "20% OFF with code msec-bf20 at checkout (ends Jan 4, 2027)"
     description: Hands-on AI security training from instructors who have presented at NorthSec, DEF CON, and Black Hat.
+  - name: Lidnight
+    url: https://lidnight.app/en/buy/?from=sad-c-bfdev
+    category: developer-tools
+    offer: "New Year 2027: 50% OFF one-time license ($9.99 to $5.00 for 1 Mac, $14.99 to $7.50 for 3 Macs) with code NY50 (Jan 1 - Jan 14, 2027)"
+    description: Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run.
