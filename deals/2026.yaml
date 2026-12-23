@@ -228,7 +228,7 @@ deals:
   - name: Outlier
     url: https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026
     category: developer-tools
-    offer: "50% off, only $19.50 until December 24, with code HOLIDAY."
+    offer: "50% off, only $19.50 until December 24, with code HOLIDAY. New Year: 33% off, only $26.13, code NEWYEAR, December 25 to January 31"
     description: Mac app that runs open AI models on your own Mac, offline. Free to start; with Pro it can read your codebase, edit files, run your tests and search the web.
   - name: Clipboard AI
     url: https://clipboardai.app/black-friday
