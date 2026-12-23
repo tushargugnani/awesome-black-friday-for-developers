@@ -105,6 +105,7 @@ Star the repo if you want a reminder when 2026 deals start landing.
 | [refer.is](https://refer.is/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bfcm-2026&utm_content=tushar) | Link shortener with QR codes and click analytics, API and MCP server for developers. | Black Friday 2026: 30% off all plans with code BF2026 (Nov 27 - Dec 1, 2026) |
 | [ProWebLook](https://proweblook.com/black-friday?utm_source=blackfridaydeals.dev&utm_medium=deal-list&utm_campaign=black-friday-2026) | Developer verification & data API suite (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server. | Black Friday 2026: 30% off credit packs and subscriptions (up to 44% off Annual) with code BFCM2026 (Nov 29 - Dec 16, 2026) |
 | [Modern Security AI Security Certification](https://www.modernsecurity.io/courses/ai-security-certification) | Hands-on AI security training from instructors who have presented at NorthSec, DEF CON, and Black Hat. | 20% OFF with code msec-bf20 at checkout (ends Jan 4, 2027) |
+| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-bfdev) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. | New Year 2027: 50% OFF one-time license ($9.99 to $5.00 for 1 Mac, $14.99 to $7.50 for 3 Macs) with code NY50 (Jan 1 - Jan 14, 2027) |
 
 ## Submit a deal
 
